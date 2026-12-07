@@ -1,0 +1,27 @@
+.hero{
+    display: flex;
+    max-width: 1300px;
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: space-between;
+    border-radius: 1rem;
+}
+.hero_img{
+    height: 480px;
+    width: 630px;
+    border-start-end-radius: 1rem;
+    border-end-end-radius: 1rem;
+    object-fit: cover;
+}
+.hero_text_wrapper{
+    padding: 2rem;
+}
+.hero_title{
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 1;
+}
+.hero_text{
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
