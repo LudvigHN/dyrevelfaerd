@@ -1,0 +1,25 @@
+.about_wrapper{
+    display: flex;
+    
+}
+.about{
+    background-color: white;
+    border-radius: 1rem;
+    margin: 1rem;
+    width: 33vw;
+    padding: 1rem;
+    box-shadow: 0 0 2 black;
+}
+.about_title{
+    font-size: 2rem;
+    font-weight: bold;
+}
+@media screen and (width <= 800px)  {
+    .about_wrapper{
+        flex-direction: column;
+    }
+    .about{
+        width: fit-content;
+    }
+    
+}
