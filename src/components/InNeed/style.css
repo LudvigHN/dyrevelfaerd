@@ -1,0 +1,12 @@
+.in_need{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 1rem;
+}
+.in_need__content{
+    margin: 2rem;
+}
+.in_need__image{
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}

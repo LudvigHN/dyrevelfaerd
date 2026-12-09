@@ -21,7 +21,7 @@ export default async function About() {
 
 
     return (
-        <div className='about_wrapper'>
+        <section className='about_wrapper'>
             {data.map((about) => {
                 return <article className='about'
                     key={about.id}>
@@ -29,6 +29,6 @@ export default async function About() {
                     <p className='about_text'>{about.content}</p>
                 </article> 
             })}
-        </div>
+        </section>
     )
 }

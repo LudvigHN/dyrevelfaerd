@@ -1,11 +1,12 @@
 .about_wrapper{
     display: flex;
-    
+    gap: 1rem;
+    margin-block: 1rem;
 }
 .about{
     background-color: white;
     border-radius: 1rem;
-    margin: 1rem;
+    
     width: 33vw;
     padding: 1rem;
     box-shadow: 0 0 2 black;

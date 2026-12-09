@@ -7,10 +7,10 @@ export default function NewsForm() {
         
     }
   return (
-    <form onSubmit={handleSubmit}>
-            <input type="text" name='name' placeholder='Navn' />
-            <input type="email" name="email" placeholder='Email'/>
-            <input type="submit" value="Tilmeld" />
+    <form onSubmit={handleSubmit} className='newsletter__form'>
+            <input type="text" name='name' placeholder='Navn' className='form__input'/>
+            <input type="email" name="email" placeholder='Email' className='form__input'/>
+            <input type="submit" value="Tilmeld" className='form__submit dark'/>
         </form>
   )
 }
