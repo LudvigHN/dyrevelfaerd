@@ -43,6 +43,10 @@ header{
   justify-content: space-between;
   padding: 1rem 2rem 0;
 }
+.header__logo{
+  height: 50px;
+  width: 50px;
+}
 nav{
   align-content: center;
 }
@@ -68,4 +72,8 @@ padding: 2rem 10vw;
 }
 .copyright{
   margin-top: 4rem;
+}
+
+.formgroup input,textarea{
+  border: solid 1px black;
 }
